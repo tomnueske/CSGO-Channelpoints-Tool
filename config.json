@@ -4,5 +4,8 @@
     "troll_reward_id" : "<insert your troll reward id here>",
     "crosshair" : "CSGO-zM7ET-a9rb7-fjsY8-Y6CD3-oSeuB",
     "sensitivity" : 0.75,
-    "volume" : 0.2
+    "volume" : 0.2,
+    "execute_cmd_cfg" : "/path/to/execute_cmd.cfg",
+    "execute_key" : "F13",
+    "crosshair_revert_ms" : 60000
 }

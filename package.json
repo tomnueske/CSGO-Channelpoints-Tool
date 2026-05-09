@@ -21,7 +21,6 @@
     "homepage": "https://github.com/tomnueske/CSGO-Channelpoints-Tool#readme",
     "dependencies": {
         "dotenv": "^16.0.0",
-        "telnet-client": "^2.0.2",
         "tmi.js": "^1.8.5"
     }
 }
